@@ -10,7 +10,6 @@ description: >
   multi-ancestry and multi-omics analysis, and open-source software for
   human genetics.
 
-icon: 🧬 # the emoji used as the favicon
 url: https://zeyunlu.github.io
 baseurl: ""
 
@@ -43,8 +42,8 @@ exclude:
   - script
   - README.md
   - LICENSE
-  - Lu_Zeyun_CV.pdf
   - Sunny Park Cuddle with Happy Dog.png
+  - luna.JPG
 
 keep_files:
   - CNAME
