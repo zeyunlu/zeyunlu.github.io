@@ -1,29 +1,38 @@
 ---
-layout: about
+layout: home
 title: about
 permalink: /
-# description: <a href="#">Affiliations</a>. Address. Contacts. Moto. Etc.
-
-profile:
-  align: right
-  image: profile.jpeg
-
-# news: true  # includes a list of news items
-# selected_papers: true # includes a list of papers marked as "selected={true}"
-social: false  # includes social icons at the bottom of the page
-
 ---
 
-Hello! I'm Zeyun Lu (鲁泽沄), a research fellow at Dana-Farber Cancer Institute and Harvard Medical School. I am fortunate to be advised by [Dr. Alexander Gusev](http://gusevlab.org/){:target="_blank"} for my postdoctoral training and to have been mentored by [Dr. Nicholas Mancuso](https://www.mancusolab.com/){:target="_blank"} during my PhD in Biostatistics at Keck School of Medicine, University of Southern California. My CV is [here](./assets/pdf/Lu_Zeyun_CV_web.pdf){:target="_blank"}.
+<p>Hello! I'm Zeyun Lu (鲁泽沄), a research fellow at Dana-Farber Cancer Institute and Harvard Medical School, where I'm fortunate to be advised by <a class="in" target="_blank" rel="noopener noreferrer" href="http://gusevlab.org/">Dr.&nbsp;Alexander (Sasha) Gusev</a>. I did my PhD in Biostatistics at the Keck School of Medicine at the University of Southern California (USC), mentored by <a class="in" target="_blank" rel="noopener noreferrer" href="https://mancusolab.github.io">Dr.&nbsp;Nicholas Mancuso</a>.</p>
 
-My current research interests focus on:
+<p>My work sits at the intersection of genetics, statistics, and software development.</p>
 
-  1. **Developing computational causal inference methods** to understand the genetic architecture of complex diseases.
-  
-  3. **Integrating electronic health record data and AI** to understand the genetic basis of treatment toxicity in cancer patients.
+<p>I study <span class="hl">how genetic variants influence complex disease</span> by developing statistical methods, running large-scale multi-ancestry and multi-omics analyses, and building the open-source software that other scientists use in their own work. Recently, I have expanded this work to integrate AI with electronic health records, studying the clinical patterns and genetic architecture of treatment toxicity.</p>
 
-I’m always excited to discuss my research and scientific topics. Feel free to PM me on X (upper left corner).
+<dl class="facts">
+  <div class="fact">
+    <dt>Papers</dt>
+    <dd>First author in <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1038/s41588-025-02262-7">Nature Genetics</a>, <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1016/j.xgen.2026.101429">Cell Genomics</a>, and the <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1016/j.ajhg.2022.07.002">American Journal of Human Genetics</a>.</dd>
+  </div>
+  <div class="fact">
+    <dt>Software</dt>
+    <dd><a target="_blank" rel="noopener noreferrer" href="https://github.com/mancusolab/sushie">sushie</a>, <a target="_blank" rel="noopener noreferrer" href="https://github.com/gusevlab/mrpeg">mrpeg</a>, and <a target="_blank" rel="noopener noreferrer" href="https://github.com/mancusolab/ma-focus">ma-focus</a>. <span class="q">Python, JAX-accelerated, widely used in the human genetics community.</span></dd>
+  </div>
+  <div class="fact">
+    <dt>Service</dt>
+    <dd>114 reviews for 42 journals, including <b>Nature Genetics</b>.<br><b>Abstract judge, ASHG 2026.</b></dd>
+  </div>
+  <div class="fact">
+    <dt>Speaking</dt>
+    <dd><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/live/DGYKWieETKM?t=2825">Commencement Student Speaker</a>, Keck School of Medicine of USC, 2024. Platform talk at ASHG.</dd>
+  </div>
+</dl>
 
-I'm from Zibo, Shandong, China. My first name, Zeyun (泽沄), is derived from the verse "His favor is like a cloud of the latter rain (Pr 16:15)" in Chinese.
+<p>My <a class="in" target="_blank" rel="noopener noreferrer" href="/assets/pdf/Lu_Zeyun_CV.pdf">CV</a> is here, and I'm always glad to talk about research. The best way to reach me is on <a class="in" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/zeyunlu">LinkedIn</a> or <a class="in" target="_blank" rel="noopener noreferrer" href="https://x.com/zeyun_lu">X</a>.</p>
 
-***In whom all the treasures of wisdom and knowledge are hidden. (Col.2:3)***
+<p>I'm from Zibo, Shandong, China. My first name, Zeyun (泽沄), is derived from the verse "His favor is like a cloud of the latter rain" (Pr&nbsp;16:15) in Chinese.</p>
+
+<p>Outside of work, my wife and I have a beautiful dog named Luna, a Lagotto Romagnolo. She loves eating, running, and cuddling with me. She does not love trucks, air conditioners, or flies.</p>
+
+<p>I also support Juventus, play riichi mahjong, and lose at both pretty regularly.</p>
