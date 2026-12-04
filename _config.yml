@@ -108,6 +108,12 @@ exclude:
   - Gemfile.lock
   - vendor
   - docs
+  - script
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - Lu_Zeyun_CV.pdf
+  - Sunny Park Cuddle with Happy Dog.png
 keep_files:
   - CNAME
   - .nojekyll
