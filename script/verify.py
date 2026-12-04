@@ -72,6 +72,21 @@ if not os.path.exists(INDEX):
     print("FATAL: _site/index.html not found. Run: bundle exec jekyll build")
     sys.exit(1)
 
+# Jekyll keeps the previous _site when a build fails, so refuse to judge
+# output that is older than any source feeding it.
+SOURCE_FILES = [os.path.join(ROOT, "_config.yml")]
+for src_dir in ("_pages", "_layouts", "_includes", "assets"):
+    for dirpath, dirnames, filenames in os.walk(os.path.join(ROOT, src_dir)):
+        for fn in filenames:
+            SOURCE_FILES.append(os.path.join(dirpath, fn))
+SOURCE_FILES = [p for p in SOURCE_FILES if os.path.exists(p)]
+newest = max(SOURCE_FILES, key=os.path.getmtime)
+if os.path.getmtime(newest) > os.path.getmtime(INDEX) + 1:
+    print("FATAL: stale build. " + os.path.relpath(newest, ROOT)
+          + " is newer than _site/index.html.")
+    print("Re-run: bundle exec jekyll build")
+    sys.exit(1)
+
 with open(INDEX, encoding="utf-8") as f:
     html = f.read()
 
