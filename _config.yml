@@ -62,13 +62,7 @@ contact_note:
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name:  # your blog must have a name for it to show up in the nav bar
-blog_description: a simple whitespace theme for academics
 permalink: /blog/:year/:title/
-
-# Pagination
-pagination:
-  enabled: true
 
 # Comments
 
@@ -123,7 +117,6 @@ keep_files:
 plugins:
   - jekyll-email-protect
   - jekyll-github-metadata
-  - jekyll-paginate-v2
   - jekyll/scholar
   - jekyll-twitter-plugin
   - jemoji
