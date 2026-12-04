@@ -45,12 +45,25 @@ def contrast(fg, bg):
 
 def parse_block(css, selector):
     """Return {token: hex} for the custom properties in one rule block."""
-    start = css.find(selector)
-    if start == -1:
+    rule = re.compile(r"(?m)^\s*" + re.escape(selector) + r"\s*\{")
+    matches = list(rule.finditer(css))
+    if len(matches) != 1:
         return {}
-    open_brace = css.find("{", start)
-    close_brace = css.find("}", open_brace)
-    body = css[open_brace + 1:close_brace]
+    body_start = matches[0].end()
+    depth = 1
+    top_level = []  # only this block's own declarations, not nested at-rules
+    for ch in css[body_start:]:
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0:
+                break
+        elif depth == 1:
+            top_level.append(ch)
+    if depth:
+        return {}
+    body = "".join(top_level)
     return dict(re.findall(r"--([\w-]+)\s*:\s*(#[0-9A-Fa-f]{6})", body))
 
 
@@ -70,9 +83,10 @@ if os.path.exists(css_path):
 
 # ------------------------------------------------- 1. no al-folio payload
 print("\n[1] No al-folio CDN payload")
-for lib in ["bootstrap", "mdb.min", "font-awesome", "academicons",
+payload = (html + "\n" + css).lower()
+for lib in ["bootstrap", "mdb", "font-awesome", "academicons",
             "jquery", "mathjax", "Roboto"]:
-    check("absent: " + lib, lib.lower() not in html.lower())
+    check("absent: " + lib, lib.lower() not in payload)
 
 # ------------------------------------------------------------ 2. content
 print("\n[2] Required copy")
@@ -94,9 +108,11 @@ for s in required:
     check("present: " + s[:46], s in html)
 
 for label in ["Papers", "Software", "Service", "Speaking"]:
-    check("facts row: " + label, ">" + label + "<" in html)
+    check("facts row: " + label, "<dt>" + label + "</dt>" in html)
+check("four fact rows", html.count('<div class="fact">') == 4,
+      "found %d" % html.count('<div class="fact">'))
 
-check("three intro paragraphs",
+check("at least 7 paragraphs",
       html.count("<p>") >= 7, "found %d <p>" % html.count("<p>"))
 
 # -------------------------------------------------------------- 3. links
@@ -139,6 +155,10 @@ joined = " ".join(hrefs)
 for h in expected_hosts:
     check("target present: " + h[:46], h in joined)
 
+for target in ("https://www.linkedin.com/in/zeyunlu", "https://x.com/zeyun_lu"):
+    check("appears exactly twice: " + target, hrefs.count(target) == 2,
+          "found %d" % hrefs.count(target))
+
 check("no link to the old CV", "Lu_Zeyun_CV_web.pdf" not in html)
 
 # ----------------------------------------------------------- 4. emphasis
@@ -150,9 +170,12 @@ check("icon row present", links_row is not None)
 if links_row:
     check("three icon SVGs", links_row.group(1).count("<svg") == 3,
           "found %d" % links_row.group(1).count("<svg"))
-check("every svg has aria-hidden",
-      html.count("<svg") == html.count("aria-hidden"),
-      "%d svg vs %d aria-hidden" % (html.count("<svg"), html.count("aria-hidden")))
+# Drop <link> tags first: the favicon data URI holds a literal "<svg" in an attribute.
+stripped = re.sub(r"""<link\b(?:"[^"]*"|'[^']*'|[^>"'])*>""", "", html)
+svg_tags = re.findall(r"<svg\b[^>]*>", stripped)
+missing = [t for t in svg_tags if "aria-hidden" not in t]
+check("every svg has aria-hidden", len(svg_tags) > 0 and not missing,
+      "%d svg elements, %d without aria-hidden" % (len(svg_tags), len(missing)))
 
 # ----------------------------------------------------------- 5. contrast
 print("\n[5] Contrast (WCAG AA, 4.5:1)")
@@ -193,8 +216,14 @@ notes.append("Self-hosted bytes: %.1f KB. Google Fonts adds roughly 90 KB more."
 
 # ------------------------------------------------------------- 7. footer
 print("\n[7] Footer")
-check("footer date", re.search(r"Last updated \w+ \d{1,2}, \d{4}", html) is not None)
-check("copyright year", re.search(r"&copy; \d{4} Zeyun Lu", html) is not None)
+footer_m = re.search(r"<footer\b.*?</footer>", html, re.S)
+check("footer element present", footer_m is not None)
+footer = footer_m.group(0) if footer_m else ""
+months = ("January|February|March|April|May|June|July|August|September|"
+          "October|November|December")
+check("footer date",
+      re.search(r"Last updated (?:%s) \d{1,2}, \d{4}" % months, footer) is not None)
+check("copyright year", re.search(r"&copy; \d{4} Zeyun Lu", footer) is not None)
 
 # -------------------------------------------------------------- summary
 print("\n" + "=" * 60)
