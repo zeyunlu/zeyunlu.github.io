@@ -10,15 +10,19 @@
     Dark variants first, brown last. Chrome honours the media attribute;
     Firefox ignores it and takes the last icon it sees, which is why the
     brown one is declared last: it is the variant that reads on either
-    tab-bar colour. apple-touch-icon gets no media attribute, since iOS
-    composites it onto its own tile.
+    tab-bar colour.
+
+    apple-touch-icon points at its own opaque file and takes no media
+    attribute. iOS composites a home-screen tile onto black, and the PNGs
+    above carry Luna's blaze and muzzle as transparency rather than white,
+    so they would invert. luna-touch-180.png has no alpha channel.
   {%- endcomment -%}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)" href="{{ '/assets/img/luna-icon-32-dark.png' | relative_url }}">
   <link rel="icon" type="image/png" sizes="180x180" media="(prefers-color-scheme: dark)" href="{{ '/assets/img/luna-icon-180-dark.png' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/luna-icon-32.png' | relative_url }}">
   <link rel="icon" type="image/png" sizes="180x180" href="{{ '/assets/img/luna-icon-180.png' | relative_url }}">
-  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/img/luna-icon-180.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/img/luna-touch-180.png' | relative_url }}">
 
   <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}"></script>
 
