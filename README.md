@@ -38,7 +38,6 @@ bundle exec jekyll build && python3 script/verify.py
 - Type is [Inter](https://rsms.me/inter/) and
   [Fraunces](https://fonts.google.com/specimen/Fraunces), both SIL OFL, served
   by Google Fonts
-- [Plausible](https://plausible.io) for analytics
 - The three profile icons follow each service's own mark
 
 See `LICENSE` for the notice this repository carries from its history.
