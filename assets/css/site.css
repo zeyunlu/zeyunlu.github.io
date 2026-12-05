@@ -77,7 +77,12 @@ h1 {
    height attribute maps to a presentational height:440px and the portrait
    renders 168x440. */
 .portrait { float: right; width: 168px; height: auto; border-radius: 7px; margin: .35rem 0 1rem 1.7rem; }
-p { margin: 0 0 1.15rem; font-size: .95rem; }
+/* Hyphenation is scoped to paragraphs on purpose. Without it a long word like
+   "conditioners" cannot fit at the end of a line, drops whole to the next one
+   and leaves a 94px hole behind; hyphenated the gap is 19px. It is NOT applied
+   to .fact dd, where the small grey caption would split "hu-man". Needs the
+   lang attribute on <html> to pick a dictionary. */
+p { margin: 0 0 1.15rem; font-size: .95rem; hyphens: auto; -webkit-hyphens: auto; }
 a.in {
   color: var(--accent); text-decoration: none;
   border-bottom: 1px solid var(--accent-line);
