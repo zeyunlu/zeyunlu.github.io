@@ -25,7 +25,7 @@ permalink: /
   </div>
   <div class="fact">
     <dt>Speaking</dt>
-    <dd><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/live/DGYKWieETKM?t=2825">Commencement Student Speaker</a>, Keck School of Medicine of USC, 2024. Platform talk at ASHG.</dd>
+    <dd><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/live/DGYKWieETKM?t=2825">Commencement Student Speaker</a>, Keck School of Medicine of USC, 2024. Platform talk at ASHG.<br>19 conference abstracts (4 first-authored) across 14 meetings.</dd>
   </div>
 </dl>
 
