@@ -29,7 +29,7 @@ permalink: /
   </div>
 </dl>
 
-<p>My <a class="in" target="_blank" rel="noopener noreferrer" href="/assets/pdf/Lu_Zeyun_CV.pdf">CV</a> is here, and I'm always glad to talk about research. The best way to reach me is on <a class="in" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/zeyunlu">LinkedIn</a> or <a class="in" target="_blank" rel="noopener noreferrer" href="https://x.com/zeyun_lu">X</a>.</p>
+<p>I'm currently looking for industry roles in statistical genetics and computational biology. My <a class="in" target="_blank" rel="noopener noreferrer" href="/assets/pdf/Lu_Zeyun_CV.pdf">CV</a> is here, and I'm always glad to talk about research. The best way to reach me is on <a class="in" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/zeyunlu">LinkedIn</a> or <a class="in" target="_blank" rel="noopener noreferrer" href="https://x.com/zeyun_lu">X</a>.</p>
 
 <p>I'm from Zibo, Shandong, China. My first name, Zeyun (泽沄), is derived from the verse "His favor is like a cloud of the latter rain" (Pr&nbsp;16:15) in Chinese.</p>
 
