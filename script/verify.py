@@ -112,7 +112,7 @@ required = [
     "how genetic variants influence complex disease",
     "other scientists use in their own work",
     "widely used in the human genetics community",
-    "114 reviews for 42 journals",
+    "121 reviews for 44 journals",
     "Abstract judge, ASHG 2026",
     "Commencement Student Speaker",
     "Lagotto Romagnolo",

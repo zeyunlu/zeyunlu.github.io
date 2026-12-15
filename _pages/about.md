@@ -21,7 +21,7 @@ permalink: /
   </div>
   <div class="fact">
     <dt>Service</dt>
-    <dd>114 reviews for 42 journals, including <b>Nature Genetics</b>.<br><b>Abstract judge, ASHG 2026.</b></dd>
+    <dd>121 reviews for 44 journals, including <b>Nature Genetics</b>.<br><b>Abstract judge, ASHG 2026.</b></dd>
   </div>
   <div class="fact">
     <dt>Speaking</dt>
