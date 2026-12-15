@@ -4,7 +4,7 @@ title: about
 permalink: /
 ---
 
-<p>Hello! I'm Zeyun Lu (鲁泽沄), a research fellow at Dana-Farber Cancer Institute and Harvard Medical School, where I'm fortunate to be advised by <a class="in" target="_blank" rel="noopener noreferrer" href="http://gusevlab.org/">Dr.&nbsp;Alexander (Sasha) Gusev</a>. I did my PhD in Biostatistics at the Keck School of Medicine at the University of Southern California (USC), mentored by <a class="in" target="_blank" rel="noopener noreferrer" href="https://mancusolab.github.io">Dr.&nbsp;Nicholas Mancuso</a>.</p>
+<p>Hello! I'm Zeyun Lu (鲁泽沄, <i>dzuh-yoon</i>), a research fellow at Dana-Farber Cancer Institute and Harvard Medical School, where I'm fortunate to be advised by <a class="in" target="_blank" rel="noopener noreferrer" href="http://gusevlab.org/">Dr.&nbsp;Alexander (Sasha) Gusev</a>. I did my PhD in Biostatistics at the Keck School of Medicine at the University of Southern California (USC), mentored by <a class="in" target="_blank" rel="noopener noreferrer" href="https://mancusolab.github.io">Dr.&nbsp;Nicholas Mancuso</a>.</p>
 
 <p>My work sits at the intersection of genetics, statistics, and software development.</p>
 
@@ -31,7 +31,7 @@ permalink: /
 
 <p>I'm currently looking for industry roles in statistical genetics and computational biology. My <a class="in" target="_blank" rel="noopener noreferrer" href="/assets/pdf/Lu_Zeyun_CV.pdf">CV</a> is here, and I'm always glad to talk about research. The best way to reach me is on <a class="in" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/zeyunlu">LinkedIn</a> or <a class="in" target="_blank" rel="noopener noreferrer" href="https://x.com/zeyun_lu">X</a>.</p>
 
-<p>I'm from Zibo, Shandong, China. My first name, Zeyun (泽沄, <i>dzuh-yoon</i>), is derived from the verse "His favor is like a cloud of the latter rain" (Pr&nbsp;16:15) in Chinese.</p>
+<p>I'm from Zibo, Shandong, China. My first name, Zeyun (泽沄), is derived from the verse "His favor is like a cloud of the latter rain" (Pr&nbsp;16:15) in Chinese.</p>
 
 <p>Outside of work, my wife and I have a beautiful dog named Luna, a Lagotto Romagnolo. She loves eating, running, and cuddling with me. She does not love trucks, air conditioners, or flies.</p>
 
