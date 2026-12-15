@@ -4,7 +4,7 @@ title: about
 permalink: /
 ---
 
-<p>Hello! I'm Zeyun Lu (鲁泽沄, <i>dzuh-YOON</i>), a research fellow at Dana-Farber Cancer Institute and Harvard Medical School, where I'm fortunate to be advised by <a class="in" target="_blank" rel="noopener noreferrer" href="http://gusevlab.org/">Dr.&nbsp;Alexander (Sasha) Gusev</a>. I did my PhD in Biostatistics at the Keck School of Medicine at the University of Southern California (USC), mentored by <a class="in" target="_blank" rel="noopener noreferrer" href="https://mancusolab.github.io">Dr.&nbsp;Nicholas Mancuso</a>.</p>
+<p>Hello! I'm Zeyun Lu (鲁泽沄, <i>dzuh-yoon</i>), a research fellow at Dana-Farber Cancer Institute and Harvard Medical School, where I'm fortunate to be advised by <a class="in" target="_blank" rel="noopener noreferrer" href="http://gusevlab.org/">Dr.&nbsp;Alexander (Sasha) Gusev</a>. I did my PhD in Biostatistics at the Keck School of Medicine at the University of Southern California (USC), mentored by <a class="in" target="_blank" rel="noopener noreferrer" href="https://mancusolab.github.io">Dr.&nbsp;Nicholas Mancuso</a>.</p>
 
 <p>My work sits at the intersection of genetics, statistics, and software development.</p>
 
@@ -21,7 +21,7 @@ permalink: /
   </div>
   <div class="fact">
     <dt>Service</dt>
-    <dd>121 reviews for 44 journals, including <b>Nature Genetics</b>.<br><b>Abstract judge, ASHG 2026.</b></dd>
+    <dd>121 reviews for 44 journals, including <b>Nature Genetics</b> and <b>Nature Communications</b>.<br><b>Abstract judge, ASHG 2026.</b></dd>
   </div>
   <div class="fact">
     <dt>Speaking</dt>
